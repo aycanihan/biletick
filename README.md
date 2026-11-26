@@ -2,7 +2,20 @@
 
 Event ticketing app with QR-code tickets and organizer/attendee roles, built with Flutter and Firebase as a university project.
 
-Screenshots coming soon
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/login.png" width="250" alt="Login"><br><sub>Login</sub></td>
+    <td align="center"><img src="screenshots/register.png" width="250" alt="Register with role selection"><br><sub>Register with role selection</sub></td>
+    <td align="center"><img src="screenshots/discover.png" width="250" alt="Discover"><br><sub>Discover</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/event-detail.png" width="250" alt="Event detail and ticket types"><br><sub>Event detail and ticket types</sub></td>
+    <td align="center"><img src="screenshots/my-tickets.png" width="250" alt="My Tickets with QR codes"><br><sub>My Tickets with QR codes</sub></td>
+    <td align="center"><img src="screenshots/profile.png" width="250" alt="Profile"><br><sub>Profile</sub></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -71,6 +84,7 @@ lib/
   core/router/, shared/, other features/ folders:
                      started feature-based refactor, not wired in yet
 scripts/             Python scripts that update event images in Firestore
+screenshots/         App screenshots used in this README
 ```
 
 ## What I learned
